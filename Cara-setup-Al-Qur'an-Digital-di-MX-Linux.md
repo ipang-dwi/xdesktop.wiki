@@ -1,3 +1,6 @@
+<img src="https://raw.githubusercontent.com/ipang-dwi/xdesktop/master/img/19/al-qur'an.png">
+
+
 * Download terlebih dahulu Al Qur'an Digital di [sini](https://drive.google.com/open?id=1K0BzQxv2eqzni4QPmWRGcZm2uVWqBAsb).
 * Extract file zip hasil download hingga menjadi folder Al Qur'an Digital.
 * Install paket aplikasi xchm dengan perintah : sudo apt install xchm
