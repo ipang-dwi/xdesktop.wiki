@@ -6,7 +6,7 @@ Machine :
 * BIOS version : 208
 
 Specs :
-Procie : Intel Core i3-2350M 2.3GHz
+* Procie : Intel Core i3-2350M 2.3GHz
 * VGA : Intel HD3000
 * HDD : Toshiba 500GB SATA2 5400RPM, replace with Intel SSD PRO 2500 180GB SATA3
 * ODD : Panasonic DVD-RW SATA2, replace with HDD HGST 1TB 7200RPM and HDD Caddy mods
